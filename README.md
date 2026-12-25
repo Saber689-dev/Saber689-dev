@@ -1,52 +1,60 @@
 <div align="center">
 
-<img src="images/asuna-banner.gif" width="100%" />
+<img src="assets/banner.gif" width="100%" alt="Saber689-dev — Saber anime banner" />
 
-<img src="images/about_me.png" width="500" />
+# ✦ Saber689-dev
 
-### ✦ 𝑨𝒔𝒖𝒏𝒂-𝒚𝒖𝒖𝒖𝒌𝒊𝒊 ✦
-**Anime enthusiast • Beginner Developer • Gamer**
+### Welcome to my GitHub profile!
 
-*「 Creating my own little world, one line of code at a time. 」*
+*Learning, building and exploring the world of web development.*
 
-<img src="https://komarev.com/ghpvc/?username=Asuna-yuuuukii&color=9b59b6&style=flat-square&label=PROFILE+VIEWS" />
+[![GitHub followers](https://img.shields.io/github/followers/Saber689-dev?style=for-the-badge&color=8A2BE2&label=Followers)](https://github.com/Saber689-dev)
+[![GitHub stars](https://img.shields.io/github/stars/Saber689-dev?style=for-the-badge&color=8A2BE2&label=Stars)](https://github.com/Saber689-dev?tab=repositories)
 
 </div>
 
 ---
 
-<img src="images/asuna.png" width="260" align="right" />
-
 ## ✧ About Me
 
-- 🌸 Hello! I'm **Asuna-yuuuukii**
-- 💻 Beginner developer passionate about programming.
-- 🎮 I enjoy video games, anime and Japanese culture.
-- 🌙 I love discovering new technologies and experimenting with code.
-- 💜 My favorite aesthetic is black, purple and neon.
-- ✨ Always learning, always improving.
+<img align="right" src="assets/about-me.gif" width="250" alt="Saber anime illustration" />
+
+```yaml
+name: Saber689-dev
+role: Beginner Developer
+currently_learning:
+  - HTML
+  - CSS
+  - JavaScript
+  - React
+interests:
+  - Web Development
+  - Anime
+  - Technology
+  - Programming
+```
+
+- Currently learning front-end development.
+- Exploring web technologies and building projects.
+- Improving my coding skills step by step.
+- Always curious to discover something new.
 
 <br clear="right"/>
 
 ---
 
-## ✧ My Skills
+## ✧ Tech Stack & Learning
 
-<img src="images/skills.png" width="500"/>
+<div align="center">
 
-- 🌱 Currently exploring web development.
-- 💻 Learning programming fundamentals.
-- ⚡ Interested in creating websites and personal projects.
-- 🔮 Always looking for new things to learn.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 
----
+*Currently learning these technologies.*
 
-## ✧ My Projects
-
-<img src="images/projects.png" width="500"/>
-
-- 🌸 **Coming Soon** — Personal projects and experiments.
-- 💜 **Coming Soon** — More creations to share.
+</div>
 
 ---
 
@@ -54,9 +62,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Asuna-yuuuukii&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=BC8CFF&icon_color=BC8CFF&text_color=E6D9FF" width="49%"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Saber689-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asuna-yuuuukii&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=BC8CFF&text_color=E6D9FF" width="49%"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saber689-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Saber689-dev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
@@ -66,7 +76,17 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Asuna-yuuuukii/Asuna-yuuuukii/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Saber689-dev/Saber689-dev/output/snake.svg" alt="Contribution snake animation" width="100%" />
+
+</div>
+
+---
+
+## ✧ Projects
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore_my_repositories-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saber689-dev?tab=repositories)
 
 </div>
 
@@ -76,7 +96,17 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Asuna--yuuuukii-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asuna-yuuuukii)
+[![GitHub](https://img.shields.io/badge/GitHub-Saber689--dev-181717?style=for-the-badge&logo=github)](https://github.com/Saber689-dev)
+
+</div>
+
+---
+
+## ✧ Star History
+
+<div align="center">
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Saber689-dev/Saber689-dev&type=Date)](https://star-history.com/#Saber689-dev/Saber689-dev)
 
 </div>
 
@@ -84,10 +114,10 @@
 
 <div align="center">
 
-*「 Even the smallest step forward is still progress. 」*
+<img src="assets/footer.gif" width="100%" alt="Saber anime footer" />
 
-**Thanks for visiting my profile! ♡**
+*「Every expert was once a beginner.」*
 
-<img src="images/asuna-footer.gif" width="350"/>
+**Thanks for visiting my profile!**
 
 </div>
